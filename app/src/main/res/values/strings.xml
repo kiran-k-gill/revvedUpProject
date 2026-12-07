@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RevvedUp</string>
+    <string name="login_title">RevvedUp Login</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="remember_creds">Remember Credentials</string>
+    <string name="login_button">Log In</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="search_title">Vehicle Search</string>
+    <string name="my_garage">My Garage</string>
+</resources>

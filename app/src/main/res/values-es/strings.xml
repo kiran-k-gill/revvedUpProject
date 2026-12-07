@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RevvedUp</string>
+    <string name="login_title">Iniciar Sesión RevvedUp</string>
+    <string name="email_label">Correo Electrónico</string>
+    <string name="password_label">Contraseña</string>
+    <string name="remember_creds">Recordar Credenciales</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="signup_button">Registrarse</string>
+    <string name="search_title">Búsqueda de Vehículos</string>
+    <string name="my_garage">Mi Garaje</string>
+</resources>
